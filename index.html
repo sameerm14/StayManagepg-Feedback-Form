@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>StayManage PG | Feedback</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <div class="header">
+        <h1>StayManage PG</h1>
+        <p class="subtitle">
+          Help us improve your experience by sharing your feedback
+        </p>
+      </div>
+
+      <form action="https://formspree.io/f/mpqazvgq" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email (optional)" />
+
+        <select name="page" required>
+          <option value="">Admin Panel issue?</option>
+          <option value="Login Page">Login Page</option>
+          <option value="Register Page">Register Page</option>
+          <option value="Dashboard">Admin Dashboard</option>
+          <option value="Rooms Page">Add Rooms Page</option>
+          <option value="Rooms Page">Add RoomsImage Page</option>
+          <option value="Rooms Page">Rooms Page</option>
+          <option value="Tenant Module">Tenant page</option>
+          <option value="Tenant Module">Add Tenants page</option>
+          <option value="Tenant Module">View Tenants page</option>
+          <option value="Rent / Payments">Rent page</option>
+          <option value="Tenant Module">Create Pdf page</option>
+          <option value="Food Module">Food Page</option>
+          <option value="Food Module">Notification Page</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <select name="page" required>
+          <option value="">Tenant Panel issue?</option>
+          <option value="Login Page">Login Page</option>
+          <option value="Register Page">Register Page</option>
+          <option value="Rooms Page">MyRooms Page</option>
+          <option value="Tenant Module">Food Menu page</option>
+          <option value="Tenant Module">Pay Rent page</option>
+          <option value="Tenant Module">Notifications page</option>
+          <option value="Rent / Payments">MyProfile page</option>
+          <option value="Tenant Module">Create Pdf page</option>
+          <option value="Food Module">Food Page</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <select name="rating" required>
+          <option value="">Rate your experience</option>
+          <option>⭐</option>
+          <option>⭐⭐</option>
+          <option>⭐⭐⭐</option>
+          <option>⭐⭐⭐⭐</option>
+          <option>⭐⭐⭐⭐⭐</option>
+        </select>
+
+        <textarea
+          name="message"
+          placeholder="Describe the issue or share your suggestion"
+          required
+        ></textarea>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </div>
+  </body>
+</html>
